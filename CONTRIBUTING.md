@@ -1,0 +1,2 @@
+- Please open issues for domain bundles you want added (health, agriculture...).
+- Keep PII-minimisation in mind: default store only hashed identifiers.
